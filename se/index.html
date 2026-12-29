@@ -307,7 +307,7 @@ h2{
 .about-links{display:flex;gap:22px;margin-top:26px;flex-wrap:wrap}
 
 /* ---------- education ---------- */
-.edu-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:20px;margin-top:38px}
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:38px}
 .edu-card{
   border:1px solid var(--line);background:var(--bg-raised);border-radius:14px;padding:28px;
   position:relative;overflow:hidden;
@@ -450,7 +450,7 @@ html[dir="rtl"] .btn svg{transform:scaleX(-1)}
       <a href="#work" data-i18n="nav.work">Work</a>
       <a href="#services" data-i18n="nav.services">Services</a>
       <a href="#about" data-i18n="nav.about">About</a>
-      <a href="#education" data-i18n="nav.education">Education</a>
+      <a href="#languages" data-i18n="nav.education">Languages</a>
       <a href="#skills" data-i18n="nav.skills">Skills</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
@@ -468,7 +468,7 @@ html[dir="rtl"] .btn svg{transform:scaleX(-1)}
   <a href="#work" data-i18n="nav.work">Work</a>
   <a href="#services" data-i18n="nav.services">Services</a>
   <a href="#about" data-i18n="nav.about">About</a>
-  <a href="#education" data-i18n="nav.education">Education</a>
+  <a href="#languages" data-i18n="nav.education">Languages</a>
   <a href="#skills" data-i18n="nav.skills">Skills</a>
   <a href="#contact" data-i18n="nav.contact">Contact</a>
 </div>
@@ -807,7 +807,7 @@ html[dir="rtl"] .btn svg{transform:scaleX(-1)}
       <div class="about-copy">
         <div class="eyebrow reveal"><span>03</span><span data-i18n="about.kicker">A little about me</span></div>
         <h2 class="reveal" data-i18n="about.title">Short version</h2>
-        <p class="reveal" data-i18n="about.p1">I'm Malek, from Damietta in Egypt. I study at the Applied Technology School in Damietta and I build web products on my own, mostly for problems I can see around me.</p>
+        <p class="reveal" data-i18n="about.p1">I'm Malek, from Damietta in Egypt. I build web products on my own, mostly for problems I can see around me.</p>
         <p class="reveal" data-i18n="about.p2">My main project is GigSprint, a focus and productivity app for freelancers and students. It has a focus timer that blocks distracting apps and sites, a 30-day plan, a skills academy, and project review by specialists. It runs on Node.js with SQLite, works in Arabic and English, and it is live.</p>
         <p class="reveal" data-i18n="about.p3">Around it I built a bilingual farm advisor that reads NASA satellite data for Nile Delta farmers, a smart glasses concept for blind users with a live obstacle dashboard, a blood sugar tracker, and a few smaller dashboards. I do the interface, the logic and the deployment myself.</p>
         <p class="reveal" data-i18n="about.p4">I'm looking for a software engineer role where I can keep shipping real products and learn from a team that reviews code properly.</p>
@@ -819,20 +819,14 @@ html[dir="rtl"] .btn svg{transform:scaleX(-1)}
     </div>
   </section>
 
-  <!-- EDUCATION -->
-  <section class="section-wrap section-space" id="education">
+  <!-- LANGUAGES -->
+  <section class="section-wrap section-space" id="languages">
     <div class="section-head reveal">
-      <div class="eyebrow"><span>04</span><span data-i18n="edu.kicker">Education</span></div>
-      <div class="top"><h2 data-i18n="edu.title">Where I'm learning.</h2></div>
-      <div class="section-sub"><p data-i18n="edu.lede">School in the morning, shipping in the evening.</p></div>
+      <div class="eyebrow"><span>04</span><span data-i18n="edu.kicker">Languages</span></div>
+      <div class="top"><h2 data-i18n="edu.title">Two languages, both in use.</h2></div>
+      <div class="section-sub"><p data-i18n="edu.lede">Arabic for interfaces, English for docs and code.</p></div>
     </div>
     <div class="edu-grid">
-      <article class="edu-card reveal">
-        <div class="years" data-i18n="edu.where">Damietta, Egypt</div>
-        <h3 data-i18n="edu.school">Applied Technology School</h3>
-        <div class="field" data-i18n="edu.field">Information technology</div>
-        <p data-i18n="edu.desc">Studying information technology in Damietta, and building real web products alongside it. Everything on this page was built outside class, tested on real devices, and put online for people to use.</p>
-      </article>
       <article class="edu-card now reveal">
         <div class="years" data-i18n="edu.langLabel">Languages</div>
         <h3 data-i18n="edu.langTitle">Both, every day</h3>
@@ -934,7 +928,7 @@ html[dir="rtl"] .btn svg{transform:scaleX(-1)}
     "nav.work":{en:"Work",ar:"شغلي"},
     "nav.services":{en:"Services",ar:"خدمات"},
     "nav.about":{en:"About",ar:"عني"},
-    "nav.education":{en:"Education",ar:"دراستي"},
+    "nav.education":{en:"Languages",ar:"اللغات"},
     "nav.skills":{en:"Skills",ar:"مهاراتي"},
     "nav.contact":{en:"Contact",ar:"تواصل"},
     "nav.cta":{en:"Get in touch",ar:"كلمني"},
@@ -1008,20 +1002,16 @@ html[dir="rtl"] .btn svg{transform:scaleX(-1)}
     "about.kicker":{en:"A little about me",ar:"عني"},
     "about.title":{en:"Short version",ar:"باختصار"},
     "about.mark":{en:"Building in motion",ar:"ببني وبتحرك"},
-    "about.p1":{en:"I'm Malek, from Damietta in Egypt. I study at the Applied Technology School in Damietta and I build web products on my own, mostly for problems I can see around me.",ar:"أنا مالك، من دمياط في مصر. بدرس في مدرسة التكنولوجيا التطبيقية في دمياط، وببني منتجات ويب لوحدي، غالبًا لمشاكل شايفها حواليا."},
+    "about.p1":{en:"I'm Malek, from Damietta in Egypt. I build web products on my own, mostly for problems I can see around me.",ar:"أنا مالك، من دمياط في مصر. ببني منتجات ويب لوحدي، غالبًا لمشاكل شايفها حواليا."},
     "about.p2":{en:"My main project is GigSprint, a focus and productivity app for freelancers and students. It has a focus timer that blocks distracting apps and sites, a 30-day plan, a skills academy, and project review by specialists. It runs on Node.js with SQLite, works in Arabic and English, and it is live.",ar:"مشروعي الأساسي GigSprint، تطبيق تركيز وإنتاجية للفريلانسرز والطلبة. فيه مؤقت تركيز بيحجب التطبيقات والمواقع المشتتة، خطة 30 يوم، أكاديمية مهارات، ومراجعة مشاريع من متخصصين. شغال على Node.js مع SQLite، بالعربي والإنجليزي، ومتاح لايف."},
     "about.p3":{en:"Around it I built a bilingual farm advisor that reads NASA satellite data for Nile Delta farmers, a smart glasses concept for blind users with a live obstacle dashboard, a blood sugar tracker, and a few smaller dashboards. I do the interface, the logic and the deployment myself.",ar:"وحواليه عملت مستشار زراعي بالعربي والإنجليزي بيقرا بيانات أقمار ناسا لمزارعي الدلتا، وفكرة نظارة ذكية للمكفوفين مع لوحة عوائق لايف، وتطبيق لمتابعة سكر الدم، وكام لوحة صغيرة كمان. بعمل الواجهة والمنطق والنشر بنفسي."},
     "about.p4":{en:"I'm looking for a software engineer role where I can keep shipping real products and learn from a team that reviews code properly.",ar:"بدور على شغل مهندس برمجيات أقدر فيه أفضل بنشر حاجات حقيقية وأتعلم من فريق بيراجع الكود بجد."},
     "about.github":{en:"GitHub profile",ar:"جيت هاب"},
     "about.email":{en:"Email me",ar:"ابعت إيميل"},
 
-    "edu.kicker":{en:"Education",ar:"دراستي"},
-    "edu.title":{en:"Where I'm learning.",ar:"بتعلم فين."},
-    "edu.lede":{en:"School in the morning, shipping in the evening.",ar:"مدرسة الصبح، وشغل ونشر بالليل."},
-    "edu.where":{en:"Damietta, Egypt",ar:"دمياط، مصر"},
-    "edu.school":{en:"Applied Technology School",ar:"مدرسة التكنولوجيا التطبيقية"},
-    "edu.field":{en:"Information technology",ar:"تكنولوجيا المعلومات"},
-    "edu.desc":{en:"Studying information technology in Damietta, and building real web products alongside it. Everything on this page was built outside class, tested on real devices, and put online for people to use.",ar:"بدرس تكنولوجيا المعلومات في دمياط، وبنشر منتجات ويب حقيقية جنب الدراسة. كل حاجة في الصفحة دي اتعملت بره الحصص، واتجربت على أجهزة حقيقية، واتنشرت عشان الناس تستخدمها."},
+    "edu.kicker":{en:"Languages",ar:"اللغات"},
+    "edu.title":{en:"Two languages, both in use.",ar:"لغتين، وبستخدم الاتنين."},
+    "edu.lede":{en:"Arabic for interfaces, English for docs and code.",ar:"العربي للواجهات، والإنجليزي للدوكس والكود."},
     "edu.langLabel":{en:"Languages",ar:"اللغات"},
     "edu.langTitle":{en:"Both, every day",ar:"الاتنين كل يوم"},
     "edu.lang1":{en:"Arabic — native, and my first language for interfaces",ar:"عربي — لغتي الأم، وأول لغة بفكر بيها في الواجهات"},
